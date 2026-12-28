@@ -1,0 +1,9 @@
+
+{
+  "appId": "com.coffeeandvanilla.admin",
+  "appName": "Coffee and Vanilla",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
